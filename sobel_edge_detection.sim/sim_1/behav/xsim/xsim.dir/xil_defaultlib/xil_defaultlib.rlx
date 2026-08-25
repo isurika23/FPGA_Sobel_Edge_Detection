@@ -1,0 +1,25 @@
+0.6
+2018.1
+Apr  4 2018
+19:30:32
+D:/Projects/HDL_project/sobel_edge_detection/rtl/clk_gen.v,1787644386,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/debounce.v,,clk_gen,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/debounce.v,1787644386,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/frame_buffer.v,,debounce,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/frame_buffer.v,1787644613,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/line_buffer.v,,frame_buffer,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/line_buffer.v,1787644504,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_capture.v,,line_buffer,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_capture.v,1787644474,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_config.v,,ov7670_capture,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_config.v,1787647346,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_registers.v,,ov7670_config,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_registers.v,1787644449,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/rgb565_to_gray.v,,ov7670_registers,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/rgb565_to_gray.v,1787644474,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/sccb_master.v,,rgb565_to_gray,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/sccb_master.v,1787647346,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/sobel_core.v,,sccb_master,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/sobel_core.v,1787644576,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/top_sobel.v,,sobel_core,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/top_sobel.v,1787647362,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/vga_timing.v,,top_sobel,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/vga_timing.v,1787644613,verilog,,D:/Projects/HDL_project/sobel_edge_detection/rtl/window_3x3.v,,vga_timing,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/rtl/window_3x3.v,1787644829,verilog,,D:/Projects/HDL_project/sobel_edge_detection/sim/tb_top_system.v,,window_3x3,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/sim/tb_image_pipeline.v,1787648815,verilog,,,,tb_image_pipeline,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/sim/tb_ov7670_capture.v,1787644925,verilog,,,,tb_ov7670_capture,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/sim/tb_sccb_master.v,1787647556,verilog,,,,tb_sccb_master,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/sim/tb_sobel_core.v,1787644880,verilog,,,,tb_sobel_core,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/sim/tb_top_system.v,1787645132,verilog,,,,tb_top_system,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/sim/tb_vga_timing.v,1787644953,verilog,,,,tb_vga_timing,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/sim/tb_window_3x3.v,1787644776,verilog,,,,tb_window_3x3,,,,,,,,
+D:/Projects/HDL_project/sobel_edge_detection/sobel_edge_detection.sim/sim_1/behav/xsim/glbl.v,1522801934,verilog,,,,glbl,,,,,,,,

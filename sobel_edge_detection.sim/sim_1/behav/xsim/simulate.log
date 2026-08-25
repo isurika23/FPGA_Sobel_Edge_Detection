@@ -1,0 +1,13 @@
+Vivado Simulator 2018.1
+Time resolution is 1 ps
+PASS flat field : |Gx|+|Gy| = 0  edge=0
+PASS vertical edge : |Gx|+|Gy| = 1020  edge=1
+PASS horizontal edge : |Gx|+|Gy| = 1020  edge=1
+PASS diagonal edge : |Gx|+|Gy| = 1530  edge=1
+PASS centre impulse : |Gx|+|Gy| = 0  edge=0
+PASS ramp (below thr) : |Gx|+|Gy| = 40  edge=0
+PASS ramp (above thr) : |Gx|+|Gy| = 40  edge=1
+--------------------------------------------------
+tb_sobel_core: ALL TESTS PASSED
+--------------------------------------------------
+$finish called at time : 820 ns : File "D:/Projects/HDL_project/sobel_edge_detection/sim/tb_sobel_core.v" Line 128

@@ -1,0 +1,44 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.1 (win64) Build 2188600 Wed Apr  4 18:40:38 MDT 2018
+| Date         : Tue Aug 25 15:50:24 2026
+| Host         : Platinum-Saber running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file D:/Projects/HDL_project/sobel_edge_detection/reports/utilization_hier.rpt
+| Design       : top_sobel
+| Device       : 7a35tcpg236-1
+| Design State : Routed
+----------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------+------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+|    Instance   |      Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++---------------+------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+| top_sobel     |            (top) |        658 |        658 |       0 |    0 | 599 |     27 |      3 |            3 |
+|   (top_sobel) |            (top) |          4 |          4 |       0 |    0 |  43 |      0 |      0 |            1 |
+|   cfg_i       |    ov7670_config |        153 |        153 |       0 |    0 |  99 |      0 |      1 |            0 |
+|     (cfg_i)   |    ov7670_config |         91 |         91 |       0 |    0 |  44 |      0 |      1 |            0 |
+|     sccb_i    |      sccb_master |         62 |         62 |       0 |    0 |  55 |      0 |      0 |            0 |
+|   clkgen_i    |          clk_gen |          1 |          1 |       0 |    0 |   0 |      0 |      0 |            0 |
+|   db_d        |         debounce |         16 |         16 |       0 |    0 |  22 |      0 |      0 |            0 |
+|   db_u        |       debounce_0 |         22 |         22 |       0 |    0 |  22 |      0 |      0 |            0 |
+|   fb_edge     |     frame_buffer |         21 |         21 |       0 |    0 |   1 |     15 |      0 |            0 |
+|   fb_gray     |   frame_buffer_1 |         16 |         16 |       0 |    0 |   2 |     12 |      0 |            0 |
+|   sob_i       |       sobel_core |         53 |         53 |       0 |    0 |  94 |      0 |      0 |            0 |
+|   tp_i        | test_pattern_gen |        208 |        208 |       0 |    0 | 170 |      0 |      0 |            2 |
+|   vga_i       |       vga_timing |         33 |         33 |       0 |    0 |  23 |      0 |      0 |            0 |
+|   win_i       |       window_3x3 |        132 |        132 |       0 |    0 | 123 |      0 |      2 |            0 |
+|     (win_i)   |       window_3x3 |         49 |         49 |       0 |    0 | 105 |      0 |      0 |            0 |
+|     lb0       |      line_buffer |         11 |         11 |       0 |    0 |   9 |      0 |      1 |            0 |
+|     lb1       |    line_buffer_2 |         74 |         74 |       0 |    0 |   9 |      0 |      1 |            0 |
++---------------+------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

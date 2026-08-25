@@ -1,0 +1,22 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../rtl/clk_gen.v" \
+"../../../../rtl/debounce.v" \
+"../../../../rtl/frame_buffer.v" \
+"../../../../rtl/line_buffer.v" \
+"../../../../rtl/ov7670_capture.v" \
+"../../../../rtl/ov7670_config.v" \
+"../../../../rtl/ov7670_registers.v" \
+"../../../../rtl/rgb565_to_gray.v" \
+"../../../../rtl/sccb_master.v" \
+"../../../../rtl/sobel_core.v" \
+"../../../../rtl/top_sobel.v" \
+"../../../../rtl/vga_timing.v" \
+"../../../../rtl/window_3x3.v" \
+"../../../../sim/tb_top_system.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

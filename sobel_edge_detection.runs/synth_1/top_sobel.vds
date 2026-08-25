@@ -1,0 +1,1042 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Tue Aug 25 15:47:08 2026
+# Process ID: 28080
+# Current directory: D:/Projects/HDL_project/sobel_edge_detection/sobel_edge_detection.runs/synth_1
+# Command line: vivado.exe -log top_sobel.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_sobel.tcl
+# Log file: D:/Projects/HDL_project/sobel_edge_detection/sobel_edge_detection.runs/synth_1/top_sobel.vds
+# Journal file: D:/Projects/HDL_project/sobel_edge_detection/sobel_edge_detection.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source top_sobel.tcl -notrace
+Command: synth_design -top top_sobel -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 14120 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 410.914 ; gain = 96.746
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_sobel' [D:/Projects/HDL_project/sobel_edge_detection/rtl/top_sobel.v:57]
+	Parameter USE_CAMERA bound to: 0 - type: integer 
+	Parameter USE_IMAGE_ROM bound to: 0 - type: integer 
+	Parameter ROM_FILE bound to: test_image_4bit.mem - type: string 
+	Parameter TP_BLANK_CYCLES bound to: 343200 - type: integer 
+	Parameter IMG_W bound to: 320 - type: integer 
+	Parameter IMG_H bound to: 240 - type: integer 
+	Parameter AW bound to: 17 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'clk_gen' [D:/Projects/HDL_project/sobel_edge_detection/rtl/clk_gen.v:13]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_BASE' [D:/Installations/vivado/Vivado/2018.1/scripts/rt/data/unisim_comp.v:25881]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 10.000000 - type: float 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKIN1_PERIOD bound to: 10.000000 - type: float 
+	Parameter CLKOUT0_DIVIDE_F bound to: 40.000000 - type: float 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT0_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT1_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT1_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT1_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT2_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT2_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT2_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT3_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT3_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT3_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT4_CASCADE bound to: FALSE - type: string 
+	Parameter CLKOUT4_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT4_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT4_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT5_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT5_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT5_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT6_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT6_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT6_PHASE bound to: 0.000000 - type: float 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter REF_JITTER1 bound to: 0.000000 - type: float 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_BASE' (1#1) [D:/Installations/vivado/Vivado/2018.1/scripts/rt/data/unisim_comp.v:25881]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [D:/Installations/vivado/Vivado/2018.1/scripts/rt/data/unisim_comp.v:609]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (2#1) [D:/Installations/vivado/Vivado/2018.1/scripts/rt/data/unisim_comp.v:609]
+INFO: [Synth 8-6155] done synthesizing module 'clk_gen' (3#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/clk_gen.v:13]
+INFO: [Synth 8-6157] synthesizing module 'ODDR' [D:/Installations/vivado/Vivado/2018.1/scripts/rt/data/unisim_comp.v:30652]
+	Parameter DDR_CLK_EDGE bound to: OPPOSITE_EDGE - type: string 
+	Parameter INIT bound to: 1'b0 
+	Parameter IS_C_INVERTED bound to: 1'b0 
+	Parameter IS_D1_INVERTED bound to: 1'b0 
+	Parameter IS_D2_INVERTED bound to: 1'b0 
+	Parameter SRTYPE bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'ODDR' (4#1) [D:/Installations/vivado/Vivado/2018.1/scripts/rt/data/unisim_comp.v:30652]
+INFO: [Synth 8-6157] synthesizing module 'ov7670_config' [D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_config.v:10]
+	Parameter CLK_HZ bound to: 25000000 - type: integer 
+	Parameter DEV_ADDR bound to: 8'b01000010 
+	Parameter GAP_US bound to: 300 - type: integer 
+	Parameter RESET_MS bound to: 3 - type: integer 
+	Parameter GAP_CYC bound to: 7500 - type: integer 
+	Parameter RESET_CYC bound to: 75000 - type: integer 
+	Parameter S_WAIT bound to: 2'b00 
+	Parameter S_SEND bound to: 2'b01 
+	Parameter S_HOLD bound to: 2'b10 
+	Parameter S_DONE bound to: 2'b11 
+INFO: [Synth 8-6157] synthesizing module 'ov7670_registers' [D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_registers.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'ov7670_registers' (5#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_registers.v:13]
+INFO: [Synth 8-6157] synthesizing module 'sccb_master' [D:/Projects/HDL_project/sobel_edge_detection/rtl/sccb_master.v:32]
+	Parameter CLK_HZ bound to: 25000000 - type: integer 
+	Parameter SCCB_HZ bound to: 100000 - type: integer 
+	Parameter DIV bound to: 62 - type: integer 
+	Parameter S_IDLE bound to: 3'b000 
+	Parameter S_START bound to: 3'b001 
+	Parameter S_BITS bound to: 3'b010 
+	Parameter S_STOP bound to: 3'b011 
+INFO: [Synth 8-6155] done synthesizing module 'sccb_master' (6#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/sccb_master.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'ov7670_config' (7#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_config.v:10]
+INFO: [Synth 8-6157] synthesizing module 'IOBUF' [D:/Installations/vivado/Vivado/2018.1/scripts/rt/data/unisim_comp.v:22659]
+	Parameter DRIVE bound to: 12 - type: integer 
+	Parameter IBUF_LOW_PWR bound to: TRUE - type: string 
+	Parameter IOSTANDARD bound to: DEFAULT - type: string 
+	Parameter SLEW bound to: SLOW - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'IOBUF' (8#1) [D:/Installations/vivado/Vivado/2018.1/scripts/rt/data/unisim_comp.v:22659]
+INFO: [Synth 8-6157] synthesizing module 'debounce' [D:/Projects/HDL_project/sobel_edge_detection/rtl/debounce.v:7]
+	Parameter CLK_HZ bound to: 25000000 - type: integer 
+	Parameter MS bound to: 10 - type: integer 
+	Parameter LIMIT bound to: 250000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'debounce' (9#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/debounce.v:7]
+INFO: [Synth 8-6157] synthesizing module 'ov7670_capture' [D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_capture.v:17]
+	Parameter IMG_W bound to: 320 - type: integer 
+	Parameter IMG_H bound to: 240 - type: integer 
+	Parameter AW bound to: 17 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ov7670_capture' (10#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_capture.v:17]
+INFO: [Synth 8-6157] synthesizing module 'rgb565_to_gray' [D:/Projects/HDL_project/sobel_edge_detection/rtl/rgb565_to_gray.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'rgb565_to_gray' (11#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/rgb565_to_gray.v:12]
+INFO: [Synth 8-6157] synthesizing module 'test_pattern_gen' [D:/Projects/HDL_project/sobel_edge_detection/rtl/test_pattern_gen.v:43]
+	Parameter IMG_W bound to: 320 - type: integer 
+	Parameter IMG_H bound to: 240 - type: integer 
+	Parameter AW bound to: 17 - type: integer 
+	Parameter BLANK_CYCLES bound to: 343200 - type: integer 
+	Parameter USE_IMAGE_ROM bound to: 0 - type: integer 
+	Parameter ROM_FILE bound to: test_image_4bit.mem - type: string 
+	Parameter RADIUS bound to: 40 - type: integer 
+	Parameter R2 bound to: 1600 - type: integer 
+	Parameter XMIN bound to: 41 - type: integer 
+	Parameter XMAX bound to: 278 - type: integer 
+	Parameter YMIN bound to: 41 - type: integer 
+	Parameter YMAX bound to: 198 - type: integer 
+	Parameter RECT_X0 bound to: 40 - type: integer 
+	Parameter RECT_X1 bound to: 144 - type: integer 
+	Parameter RECT_Y0 bound to: 30 - type: integer 
+	Parameter RECT_Y1 bound to: 120 - type: integer 
+	Parameter CHK_X1 bound to: 80 - type: integer 
+	Parameter CHK_Y0 bound to: 168 - type: integer 
+	Parameter CHK_Y1 bound to: 232 - type: integer 
+	Parameter DIAG_X0 bound to: 160 - type: integer 
+	Parameter DIAG_Y1 bound to: 108 - type: integer 
+	Parameter DIAG_OR bound to: 192 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'test_pattern_gen' (12#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/test_pattern_gen.v:43]
+INFO: [Synth 8-6157] synthesizing module 'frame_buffer' [D:/Projects/HDL_project/sobel_edge_detection/rtl/frame_buffer.v:15]
+	Parameter DATA_W bound to: 8 - type: integer 
+	Parameter DEPTH bound to: 76800 - type: integer 
+	Parameter AW bound to: 17 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* ram_style = "block" *) [D:/Projects/HDL_project/sobel_edge_detection/rtl/frame_buffer.v:31]
+INFO: [Synth 8-6155] done synthesizing module 'frame_buffer' (13#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/frame_buffer.v:15]
+INFO: [Synth 8-6157] synthesizing module 'window_3x3' [D:/Projects/HDL_project/sobel_edge_detection/rtl/window_3x3.v:34]
+	Parameter DATA_W bound to: 8 - type: integer 
+	Parameter IMG_W bound to: 320 - type: integer 
+	Parameter IMG_H bound to: 240 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'line_buffer' [D:/Projects/HDL_project/sobel_edge_detection/rtl/line_buffer.v:17]
+	Parameter DATA_W bound to: 8 - type: integer 
+	Parameter LINE_LEN bound to: 319 - type: integer 
+	Parameter AW bound to: 9 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* ram_style = "block" *) [D:/Projects/HDL_project/sobel_edge_detection/rtl/line_buffer.v:30]
+INFO: [Synth 8-6155] done synthesizing module 'line_buffer' (14#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/line_buffer.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'window_3x3' (15#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/window_3x3.v:34]
+INFO: [Synth 8-6157] synthesizing module 'sobel_core' [D:/Projects/HDL_project/sobel_edge_detection/rtl/sobel_core.v:23]
+	Parameter DATA_W bound to: 8 - type: integer 
+	Parameter SW bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sobel_core' (16#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/sobel_core.v:23]
+INFO: [Synth 8-6157] synthesizing module 'vga_timing' [D:/Projects/HDL_project/sobel_edge_detection/rtl/vga_timing.v:12]
+	Parameter H_VIS bound to: 640 - type: integer 
+	Parameter H_FP bound to: 16 - type: integer 
+	Parameter H_SY bound to: 96 - type: integer 
+	Parameter H_BP bound to: 48 - type: integer 
+	Parameter V_VIS bound to: 480 - type: integer 
+	Parameter V_FP bound to: 10 - type: integer 
+	Parameter V_SY bound to: 2 - type: integer 
+	Parameter V_BP bound to: 33 - type: integer 
+	Parameter H_TOT bound to: 800 - type: integer 
+	Parameter V_TOT bound to: 525 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'vga_timing' (17#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/vga_timing.v:12]
+WARNING: [Synth 8-6014] Unused sequential element use_cam_sync_reg was removed.  [D:/Projects/HDL_project/sobel_edge_detection/rtl/top_sobel.v:148]
+WARNING: [Synth 8-6014] Unused sequential element gray_addr_reg was removed.  [D:/Projects/HDL_project/sobel_edge_detection/rtl/top_sobel.v:262]
+WARNING: [Synth 8-6014] Unused sequential element gray_fstart_reg was removed.  [D:/Projects/HDL_project/sobel_edge_detection/rtl/top_sobel.v:263]
+INFO: [Synth 8-6155] done synthesizing module 'top_sobel' (18#1) [D:/Projects/HDL_project/sobel_edge_detection/rtl/top_sobel.v:57]
+WARNING: [Synth 8-3917] design top_sobel has port led[12] driven by constant 1
+WARNING: [Synth 8-3917] design top_sobel has port led[11] driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port led[10] driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port led[9] driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port led[8] driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port ov7670_pwdn driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port ov7670_reset_n driven by constant 1
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[7]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[6]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[5]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[4]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[3]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[2]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[1]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[0]
+WARNING: [Synth 8-3331] design test_pattern_gen has unconnected port rom_select
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[15]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[14]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[13]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[12]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[11]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[10]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[9]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[8]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[7]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[6]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[5]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[4]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[2]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port ov7670_pclk
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 619.598 ; gain = 305.430
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 619.598 ; gain = 305.430
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 619.598 ; gain = 305.430
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Projects/HDL_project/sobel_edge_detection/constraints/basys3_common.xdc]
+Finished Parsing XDC File [D:/Projects/HDL_project/sobel_edge_detection/constraints/basys3_common.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Projects/HDL_project/sobel_edge_detection/constraints/basys3_common.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_sobel_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_sobel_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [D:/Projects/HDL_project/sobel_edge_detection/constraints/basys3_nocam.xdc]
+Finished Parsing XDC File [D:/Projects/HDL_project/sobel_edge_detection/constraints/basys3_nocam.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Projects/HDL_project/sobel_edge_detection/constraints/basys3_nocam.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_sobel_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_sobel_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 1 instances
+  MMCME2_BASE => MMCME2_ADV: 1 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 821.195 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:26 ; elapsed = 00:00:30 . Memory (MB): peak = 821.195 ; gain = 507.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:26 ; elapsed = 00:00:30 . Memory (MB): peak = 821.195 ; gain = 507.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:30 . Memory (MB): peak = 821.195 ; gain = 507.027
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6014] Unused sequential element dout_reg was removed.  [D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_registers.v:21]
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'sccb_master'
+INFO: [Synth 8-5546] ROM "state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "bitidx" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "ready" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ov7670_config'
+INFO: [Synth 8-5546] ROM "state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "done" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tick" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "level" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "s1_fstart" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "row" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "active" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "blank_cnt" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "s1_fstart" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "row" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "active" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "blank_cnt" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "vx" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "vx" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "vy" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "vy" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "card0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "row" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "vcnt" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                               00 |                              000
+                 S_START |                               01 |                              001
+                  S_BITS |                               10 |                              010
+                  S_STOP |                               11 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'sccb_master'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_WAIT |                               00 |                               00
+                  S_DONE |                               01 |                               11
+                  S_SEND |                               10 |                               01
+                  S_HOLD |                               11 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ov7670_config'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:27 ; elapsed = 00:00:31 . Memory (MB): peak = 821.195 ; gain = 507.027
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     18 Bit       Adders := 2     
+	   2 Input     12 Bit       Adders := 4     
+	   3 Input     12 Bit       Adders := 3     
+	   7 Input     12 Bit       Adders := 2     
+	   2 Input     11 Bit       Adders := 2     
+	   2 Input     10 Bit       Adders := 10    
+	   2 Input      9 Bit       Adders := 3     
+	   2 Input      8 Bit       Adders := 2     
+	   2 Input      7 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 1     
+	   2 Input      2 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	               27 Bit    Registers := 1     
+	               18 Bit    Registers := 2     
+	               17 Bit    Registers := 4     
+	               16 Bit    Registers := 2     
+	               12 Bit    Registers := 6     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 20    
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 20    
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 37    
++---RAMs : 
+	             600K Bit         RAMs := 2     
+	               2K Bit         RAMs := 2     
++---ROMs : 
+	                              ROMs := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+	   4 Input     32 Bit        Muxes := 1     
+	   4 Input     27 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 2     
+	   2 Input     12 Bit        Muxes := 8     
+	   2 Input      9 Bit        Muxes := 5     
+	   5 Input      8 Bit        Muxes := 1     
+	   3 Input      8 Bit        Muxes := 1     
+	   4 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 13    
+	   2 Input      3 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 3     
+	   2 Input      2 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 25    
+	   2 Input      1 Bit        Muxes := 35    
+	   5 Input      1 Bit        Muxes := 2     
+	   3 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module top_sobel 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 1     
++---Registers : 
+	               17 Bit    Registers := 1     
+	                8 Bit    Registers := 3     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input      4 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 1     
+Module ov7670_registers 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
++---ROMs : 
+	                              ROMs := 1     
+Module sccb_master 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      5 Bit       Adders := 1     
+	   2 Input      2 Bit       Adders := 1     
++---Registers : 
+	               27 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   4 Input     27 Bit        Muxes := 1     
+	   4 Input      5 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 18    
+	   2 Input      1 Bit        Muxes := 1     
+	   5 Input      1 Bit        Muxes := 2     
+Module ov7670_config 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input      8 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+	   4 Input     32 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 5     
+	   3 Input      1 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 5     
+Module debounce 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 1     
+Module ov7670_capture 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      9 Bit       Adders := 1     
++---Registers : 
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 1     
+	               10 Bit    Registers := 2     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input      9 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 10    
+Module rgb565_to_gray 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
+Module test_pattern_gen 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 2     
+	   3 Input     12 Bit       Adders := 3     
+	   2 Input     11 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 3     
+	   2 Input      7 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               17 Bit    Registers := 2     
+	               12 Bit    Registers := 2     
+	               10 Bit    Registers := 6     
+	                8 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 6     
+	   5 Input      8 Bit        Muxes := 1     
+	   3 Input      8 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 10    
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 11    
+Module frame_buffer 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
++---RAMs : 
+	             600K Bit         RAMs := 1     
+Module line_buffer 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      9 Bit       Adders := 1     
++---Registers : 
+	                8 Bit    Registers := 1     
++---RAMs : 
+	               2K Bit         RAMs := 1     
++---Muxes : 
+	   2 Input      9 Bit        Muxes := 1     
+Module window_3x3 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 4     
++---Registers : 
+	               10 Bit    Registers := 4     
+	                8 Bit    Registers := 9     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 2     
+Module sobel_core 
+Detailed RTL Component Info : 
++---Adders : 
+	   7 Input     12 Bit       Adders := 2     
+	   2 Input     12 Bit       Adders := 2     
+	   2 Input     11 Bit       Adders := 1     
++---Registers : 
+	               12 Bit    Registers := 4     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 6     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+Module vga_timing 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 2     
++---Registers : 
+	               10 Bit    Registers := 2     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5546] ROM "state" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-6014] Unused sequential element index_reg_rep was removed.  [D:/Projects/HDL_project/sobel_edge_detection/rtl/ov7670_config.v:41]
+INFO: [Synth 8-5546] ROM "blank_cnt" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "row" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "active" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "s1_fstart" won't be mapped to RAM because it is too sparse
+DSP Report: Generating DSP d20, operation Mode is: A*B.
+DSP Report: operator d20 is absorbed into DSP d20.
+DSP Report: Generating DSP d2, operation Mode is: PCIN+A*B.
+DSP Report: operator d2 is absorbed into DSP d2.
+DSP Report: operator d20 is absorbed into DSP d2.
+INFO: [Synth 8-5546] ROM "row" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "vcnt" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-6014] Unused sequential element g2y_i/dout_valid_reg was removed.  [D:/Projects/HDL_project/sobel_edge_detection/rtl/rgb565_to_gray.v:28]
+WARNING: [Synth 8-6014] Unused sequential element g2y_i/dout_reg was removed.  [D:/Projects/HDL_project/sobel_edge_detection/rtl/rgb565_to_gray.v:29]
+INFO: [Synth 8-5546] ROM "db_u/level" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "db_d/level" won't be mapped to RAM because it is too sparse
+DSP Report: Generating DSP sob_addr, operation Mode is: C+A*(B:0x140).
+DSP Report: operator sob_addr is absorbed into DSP sob_addr.
+DSP Report: operator sob_addr0 is absorbed into DSP sob_addr.
+WARNING: [Synth 8-3917] design top_sobel has port led[12] driven by constant 1
+WARNING: [Synth 8-3917] design top_sobel has port led[11] driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port led[10] driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port led[9] driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port led[8] driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port ov7670_pwdn driven by constant 0
+WARNING: [Synth 8-3917] design top_sobel has port ov7670_reset_n driven by constant 1
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[7]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[6]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[5]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[4]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[3]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[2]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[1]
+WARNING: [Synth 8-3331] design sobel_core has unconnected port p22[0]
+WARNING: [Synth 8-3331] design test_pattern_gen has unconnected port rom_select
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[15]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[14]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[13]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[12]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[11]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[10]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[9]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[8]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[7]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[6]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[5]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[4]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port sw[2]
+WARNING: [Synth 8-3331] design top_sobel has unconnected port ov7670_pclk
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\cfg_i/sccb_i/shreg_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\tp_i/vx_reg[0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\tp_i/vx_reg[1] )
+INFO: [Synth 8-3886] merging instance 'tp_i/vx_reg[2]' (FDRE) to 'tp_i/vx_reg[3]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\tp_i/vy_reg[0] )
+INFO: [Synth 8-3886] merging instance 'tp_i/vy_reg[1]' (FDRE) to 'tp_i/vy_reg[2]'
+INFO: [Synth 8-3886] merging instance 'tp_i/vy_reg[2]' (FDRE) to 'tp_i/vy_reg[3]'
+INFO: [Synth 8-3886] merging instance 'rstp_sync_reg[0]' (FD) to 'rst25_sync_reg[0]'
+INFO: [Synth 8-3886] merging instance 'rstp_sync_reg[1]' (FD) to 'rst25_sync_reg[1]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[0]' (FD) to 'rd_addr_reg[0]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[1]' (FD) to 'rd_addr_reg[1]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[2]' (FD) to 'rd_addr_reg[2]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[3]' (FD) to 'rd_addr_reg[3]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[4]' (FD) to 'rd_addr_reg[4]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[5]' (FD) to 'rd_addr_reg[5]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[6]' (FD) to 'rd_addr_reg[6]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[7]' (FD) to 'rd_addr_reg[7]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[8]' (FD) to 'rd_addr_reg[8]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[9]' (FD) to 'rd_addr_reg[9]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[10]' (FD) to 'rd_addr_reg[10]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[11]' (FD) to 'rd_addr_reg[11]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[12]' (FD) to 'rd_addr_reg[12]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[13]' (FD) to 'rd_addr_reg[13]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[14]' (FD) to 'rd_addr_reg[14]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[15]' (FD) to 'rd_addr_reg[15]'
+INFO: [Synth 8-3886] merging instance 'rd_addr_reg_rep[16]' (FD) to 'rd_addr_reg[16]'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__18' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__17' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__16' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__15' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__2' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__1' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__0' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__19' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__18' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__17' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__16' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__15' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__3' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__2' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__1' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__0' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__19' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__3' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__20' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__4' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__20' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__4' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__21' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_15/fb_gray/mem_reg_mux_sel__5' (FD) to 'i_15/fb_gray/mem_reg_mux_sel__6'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__21' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'i_16/fb_edge/mem_reg_mux_sel__5' (FD) to 'i_16/fb_edge/mem_reg_mux_sel__6'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (p_0_out_inferred/\threshold_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\thr_p0_reg[0] )
+INFO: [Synth 8-3886] merging instance 'thr_p_reg[0]' (FD) to 'thr_p0_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\thr_p0_reg[0] )
+WARNING: [Synth 8-3332] Sequential element (cfg_i/sccb_i/shreg_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/href_d_reg) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/byte_sel_reg) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[8]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[7]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[6]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[5]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[4]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[3]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[2]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[1]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_r_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_valid_reg) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/hi_byte_reg[7]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/hi_byte_reg[6]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/hi_byte_reg[5]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/hi_byte_reg[4]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/hi_byte_reg[3]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/hi_byte_reg[2]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/hi_byte_reg[1]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/hi_byte_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[15]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[14]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[13]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[12]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[11]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[10]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[9]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[8]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[7]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[6]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[5]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[4]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[3]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[2]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[1]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/pixel_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[16]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[15]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[14]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[13]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[12]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[11]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[10]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[9]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[8]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[7]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[6]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[5]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[4]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[3]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[2]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[1]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/addr_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[8]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[7]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[6]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[5]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[4]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[3]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[2]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[1]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/col_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[9]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[8]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[7]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[6]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[5]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[4]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[3]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[2]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[1]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/row_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/vsync_d_reg) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/frame_start_reg) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (cap_i/line_start_reg) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (tp_i/vx_reg[1]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (tp_i/vx_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (tp_i/vy_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/agy_2_reg[11]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/agx_2_reg[11]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/magnitude_reg[6]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/magnitude_reg[5]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/magnitude_reg[4]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/magnitude_reg[3]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/magnitude_reg[2]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/magnitude_reg[1]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (sob_i/magnitude_reg[0]) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_gray/mem_reg_mux_sel__7) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_gray/mem_reg_mux_sel__8) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_gray/mem_reg_mux_sel__9) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_gray/mem_reg_mux_sel__10) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_gray/mem_reg_mux_sel__11) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_gray/mem_reg_mux_sel__12) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_gray/mem_reg_mux_sel__13) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_gray/mem_reg_mux_sel__14) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_edge/mem_reg_mux_sel__7) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_edge/mem_reg_mux_sel__8) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_edge/mem_reg_mux_sel__9) is unused and will be removed from module top_sobel.
+WARNING: [Synth 8-3332] Sequential element (fb_edge/mem_reg_mux_sel__10) is unused and will be removed from module top_sobel.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:36 . Memory (MB): peak = 821.195 ; gain = 507.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++-----------------+---------------+---------------+----------------+
+|Module Name      | RTL Object    | Depth x Width | Implemented As | 
++-----------------+---------------+---------------+----------------+
+|ov7670_registers | dout_reg      | 256x16        | Block RAM      | 
+|ov7670_config    | index_reg_rep | 256x16        | Block RAM      | 
++-----------------+---------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping  Report (see note below)
++------------+-------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object        | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+-------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|top_sobel   | win_i/lb0/mem_reg | 512 x 8(READ_FIRST)    | W |   | 512 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|top_sobel   | win_i/lb1/mem_reg | 512 x 8(READ_FIRST)    | W |   | 512 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|top_sobel   | fb_gray/mem_reg   | 128 K x 8(READ_FIRST)  | W |   | 128 K x 8(WRITE_FIRST) |   | R | Port A and B     | 0      | 24     | 
+|top_sobel   | fb_edge/mem_reg   | 128 K x 8(READ_FIRST)  | W |   | 128 K x 8(WRITE_FIRST) |   | R | Port A and B     | 0      | 24     | 
++------------+-------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The tale above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+DSP: Preliminary Mapping  Report (see note below)
++-----------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name      | DSP Mapping   | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|test_pattern_gen | A*B           | 12     | 12     | -      | -      | 24     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|test_pattern_gen | PCIN+A*B      | 12     | 12     | -      | -      | 24     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|top_sobel        | C+A*(B:0x140) | 10     | 9      | 10     | -      | 17     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++-----------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4480] The timing for the instance i_0/cfg_i/index_reg_rep (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_13/win_i/lb0/mem_reg (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_15/fb_gray/mem_reg_1_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_15/fb_gray/mem_reg_1_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_15/fb_gray/mem_reg_1_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_15/fb_gray/mem_reg_1_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_15/fb_gray/mem_reg_1_4__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_15/fb_gray/mem_reg_1_5__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_15/fb_gray/mem_reg_1_6__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_15/fb_gray/mem_reg_1_7__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_3__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_4__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_5__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_6__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance i_16/fb_edge/mem_reg_1_7__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:46 ; elapsed = 00:00:51 . Memory (MB): peak = 879.293 ; gain = 565.125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:48 ; elapsed = 00:00:53 . Memory (MB): peak = 916.832 ; gain = 602.664
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping  Report
++------------+-------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object        | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+-------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|top_sobel   | win_i/lb0/mem_reg | 512 x 8(READ_FIRST)    | W |   | 512 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|top_sobel   | win_i/lb1/mem_reg | 512 x 8(READ_FIRST)    | W |   | 512 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|top_sobel   | fb_gray/mem_reg   | 128 K x 8(READ_FIRST)  | W |   | 128 K x 8(WRITE_FIRST) |   | R | Port A and B     | 0      | 24     | 
+|top_sobel   | fb_edge/mem_reg   | 128 K x 8(READ_FIRST)  | W |   | 128 K x 8(WRITE_FIRST) |   | R | Port A and B     | 0      | 24     | 
++------------+-------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3886] merging instance 'fb_edge/mem_reg_mux_sel__22' (FD) to 'fb_gray/mem_reg_mux_sel__22'
+INFO: [Synth 8-3886] merging instance 'fb_edge/mem_reg_mux_sel__6' (FD) to 'fb_gray/mem_reg_mux_sel__6'
+INFO: [Synth 8-4480] The timing for the instance win_i/lb0/mem_reg (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_gray/mem_reg_1_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_gray/mem_reg_1_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_gray/mem_reg_1_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_gray/mem_reg_1_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_gray/mem_reg_1_4__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_gray/mem_reg_1_5__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_gray/mem_reg_1_6__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_gray/mem_reg_1_7__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_3__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_4__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_5__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_6__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance fb_edge/mem_reg_1_7__0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:49 ; elapsed = 00:00:54 . Memory (MB): peak = 925.867 ; gain = 611.699
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6064] Net n_0_738 is driving 40 big block pins (URAM, BRAM and DSP loads). Created 4 replicas of its driver. 
+INFO: [Synth 8-6064] Net n_0_739 is driving 32 big block pins (URAM, BRAM and DSP loads). Created 4 replicas of its driver. 
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:50 ; elapsed = 00:00:55 . Memory (MB): peak = 925.867 ; gain = 611.699
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:50 ; elapsed = 00:00:55 . Memory (MB): peak = 925.867 ; gain = 611.699
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:50 ; elapsed = 00:00:56 . Memory (MB): peak = 925.867 ; gain = 611.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:50 ; elapsed = 00:00:56 . Memory (MB): peak = 925.867 ; gain = 611.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:50 ; elapsed = 00:00:56 . Memory (MB): peak = 925.867 ; gain = 611.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:50 ; elapsed = 00:00:56 . Memory (MB): peak = 925.867 ; gain = 611.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |BUFG        |     1|
+|2     |CARRY4      |    91|
+|3     |DSP48E1     |     2|
+|4     |DSP48E1_2   |     1|
+|5     |LUT1        |   105|
+|6     |LUT2        |   198|
+|7     |LUT3        |   159|
+|8     |LUT4        |   113|
+|9     |LUT5        |    84|
+|10    |LUT6        |   111|
+|11    |MMCME2_BASE |     1|
+|12    |ODDR        |     1|
+|13    |RAMB18E1_1  |     1|
+|14    |RAMB18E1_2  |     1|
+|15    |RAMB18E1_3  |     1|
+|16    |RAMB36E1    |     9|
+|17    |RAMB36E1_1  |     9|
+|18    |RAMB36E1_2  |     9|
+|19    |FDRE        |   543|
+|20    |FDSE        |    55|
+|21    |IBUF        |     6|
+|22    |IOBUF       |     1|
+|23    |OBUF        |    34|
++------+------------+------+
+
+Report Instance Areas: 
++------+-----------+-----------------+------+
+|      |Instance   |Module           |Cells |
++------+-----------+-----------------+------+
+|1     |top        |                 |  1536|
+|2     |  cfg_i    |ov7670_config    |   271|
+|3     |    sccb_i |sccb_master      |   122|
+|4     |  clkgen_i |clk_gen          |     3|
+|5     |  db_d     |debounce         |    52|
+|6     |  db_u     |debounce_0       |    60|
+|7     |  fb_edge  |frame_buffer     |    34|
+|8     |  fb_gray  |frame_buffer_1   |    18|
+|9     |  sob_i    |sobel_core       |   185|
+|10    |  tp_i     |test_pattern_gen |   465|
+|11    |  vga_i    |vga_timing       |    70|
+|12    |  win_i    |window_3x3       |   288|
+|13    |    lb0    |line_buffer      |    24|
+|14    |    lb1    |line_buffer_2    |    87|
++------+-----------+-----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:50 ; elapsed = 00:00:56 . Memory (MB): peak = 925.867 ; gain = 611.699
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 139 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:31 ; elapsed = 00:00:47 . Memory (MB): peak = 925.867 ; gain = 410.102
+Synthesis Optimization Complete : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 925.867 ; gain = 611.699
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 133 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 1 instances
+  MMCME2_BASE => MMCME2_ADV: 1 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+193 Infos, 167 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:53 ; elapsed = 00:01:00 . Memory (MB): peak = 925.867 ; gain = 624.559
+INFO: [Common 17-1381] The checkpoint 'D:/Projects/HDL_project/sobel_edge_detection/sobel_edge_detection.runs/synth_1/top_sobel.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_sobel_utilization_synth.rpt -pb top_sobel_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 925.867 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Tue Aug 25 15:48:17 2026...
