@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Tue Aug 25 15:48:28 2026
+# Process ID: 40500
+# Current directory: D:/Projects/HDL_project/sobel_edge_detection/sobel_edge_detection.runs/impl_1
+# Command line: vivado.exe -log top_sobel.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_sobel.tcl -notrace
+# Log file: D:/Projects/HDL_project/sobel_edge_detection/sobel_edge_detection.runs/impl_1/top_sobel.vdi
+# Journal file: D:/Projects/HDL_project/sobel_edge_detection/sobel_edge_detection.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source top_sobel.tcl -notrace

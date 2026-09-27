@@ -1,0 +1,100 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.1 (win64) Build 2188600 Wed Apr  4 18:40:38 MDT 2018
+| Date         : Tue Aug 25 15:49:23 2026
+| Host         : Platinum-Saber running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_sobel_control_sets_placed.rpt
+| Design       : top_sobel
+| Device       : xc7a35t
+--------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    29 |
+| Unused register locations in slices containing registers |   129 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      1 |            4 |
+|      4 |            3 |
+|      5 |            1 |
+|      6 |            1 |
+|      7 |            1 |
+|      8 |            1 |
+|     10 |            5 |
+|    16+ |           13 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              55 |           25 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |             202 |           57 |
+| Yes          | No                    | No                     |              47 |           13 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             295 |           96 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------+--------------------------------+--------------------------------+------------------+----------------+
+|   Clock Signal   |          Enable Signal         |        Set/Reset Signal        | Slice Load Count | Bel Load Count |
++------------------+--------------------------------+--------------------------------+------------------+----------------+
+|  clkgen_i/clk_25 | cfg_i/sccb_i/ack_error_i_1_n_0 | rst25                          |                1 |              1 |
+|  clkgen_i/clk_25 | cfg_i/sccb_i/sioc_i_1_n_0      | rst25                          |                1 |              1 |
+|  clkgen_i/clk_25 | cfg_i/sccb_i/siod_t_i_1_n_0    | rst25                          |                1 |              1 |
+|  clkgen_i/clk_25 | cfg_i/done_i_1_n_0             | rst25                          |                1 |              1 |
+|  clkgen_i/clk_25 |                                | tp_i/gray[5]_i_1_n_0           |                1 |              4 |
+|  clkgen_i/clk_25 | tp_i/ccx0_carry_n_0            | tp_i/ccx[11]_i_1_n_0           |                2 |              4 |
+|  clkgen_i/clk_25 | tp_i/ccx0_carry_n_0            | tp_i/ccy[11]_i_1_n_0           |                2 |              4 |
+|  clkgen_i/clk_25 | cfg_i/sccb_i/bitidx            | rst25                          |                2 |              5 |
+|  clkgen_i/clk_25 | tp_i/ccx0_carry_n_0            | rst25                          |                1 |              6 |
+|  clkgen_i/clk_25 | db_u/E[0]                      | rst25                          |                2 |              7 |
+|  clkgen_i/clk_25 | cfg_i/sccb_i/index_reg[0][0]   | rst25                          |                3 |              8 |
+|  clkgen_i/clk_25 | tp_i/frame[9]_i_1_n_0          | rst25                          |                2 |             10 |
+|  clkgen_i/clk_25 | tp_i/row[9]_i_1_n_0            | tp_i/addr_ctr                  |                4 |             10 |
+|  clkgen_i/clk_25 | vga_i/vcnt[9]_i_1_n_0          | rst25                          |                3 |             10 |
+|  clkgen_i/clk_25 | win_i/row[9]_i_1__0_n_0        | tp_i/SR[0]                     |                3 |             10 |
+|  clkgen_i/clk_25 | tp_i/ccy                       |                                |                2 |             10 |
+|  clkgen_i/clk_25 |                                | cfg_i/sccb_i/divcnt[0]_i_1_n_0 |                4 |             16 |
+|  clkgen_i/clk_25 |                                | db_d/cnt[17]_i_1__0_n_0        |                4 |             18 |
+|  clkgen_i/clk_25 |                                | db_u/cnt[17]_i_1_n_0           |                4 |             18 |
+|  clkgen_i/clk_25 | tp_i/tp_valid                  | rst25                          |                8 |             18 |
+|  clkgen_i/clk_25 | win_i/cx[9]_i_1_n_0            | tp_i/SR[0]                     |                5 |             20 |
+|  clkgen_i/clk_25 | tp_i/blank_cnt[0]_i_2_n_0      | tp_i/blank_cnt[0]_i_1_n_0      |                5 |             20 |
+|  clkgen_i/clk_25 | cfg_i/sccb_i/shreg_0           | rst25                          |               11 |             26 |
+|  clkgen_i/clk_25 | tp_i/active_reg_n_0            | tp_i/addr_ctr                  |                9 |             27 |
+|  clkgen_i/clk_25 | cfg_i/sccb_i/E[0]              | rst25                          |               12 |             32 |
+|  clkgen_i/clk_25 | tp_i/s1_col                    |                                |               11 |             37 |
+|  clkgen_i/clk_25 |                                |                                |               25 |             55 |
+|  clkgen_i/clk_25 | tp_i/tp_valid                  | tp_i/SR[0]                     |               18 |             74 |
+|  clkgen_i/clk_25 |                                | rst25                          |               44 |            146 |
++------------------+--------------------------------+--------------------------------+------------------+----------------+
+
+
